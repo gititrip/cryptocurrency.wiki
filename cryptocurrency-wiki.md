@@ -1,4 +1,4 @@
-# bitcoin
+# bitcoin - بیت کوین
 بیت کوین (BITCOIN)
  این روزها واژه ای تازه مطرح شده است به نام [بیت کوین](https://coinextend.com/currencies/bitcoin/)  (BITCOIN) . . . .
 
